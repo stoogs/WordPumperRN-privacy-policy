@@ -19,4 +19,4 @@ The app uses the minimum permissions required to function:
 When you download a book, you are connecting directly to Project Gutenberg (or other public domain sources). Their own privacy policies apply to those web requests.
 
 ### 4. Contact
-If you have any questions, please contact: [39033186+stoogs@users.noreply.github.com]
+If you have any questions, please contact: [39033186+stoogs [at] users [dot] noreply [dot] github [dot] com]
